@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIOVIA Cold Brews | Personalisierte Bio-Getränke für Energie, Fokus & Balance</title>
+  <meta name="description" content="100 % Bio Cold Brew Kaffee, Matcha & Kräuter-Infusions in 330 ml Mehrweg-Glasflaschen. 16h kalt extrahiert, maßgeschneidert für dein Bedürfnis." />
+
+  <!-- Google Fonts: Archivo Black (Display), Pacifico (Retro Script), Plus Jakarta Sans (Editorial UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            offwhite: '#F7F5F0',
+            cream: '#FFF9F0',
+            skytop: '#A8D5F2',
+            skylight: '#E8F4FC',
+            espresso: '#1A1412',
+            crimson: '#D92B2B',
+            crimsonDark: '#B51F1F',
+          },
+          fontFamily: {
+            display: ['"Archivo Black"', 'sans-serif'],
+            script: ['"Pacifico"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Strukturierte Daten (Schema.org JSON-LD) für SEO & Generative Engine Optimization (GEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "BIOVIA Cold Brews",
+        "url": "https://biovia.de",
+        "description": "BIOVIA ist ein nachhaltiger Anbieter von 100 % biologischen, 16 Stunden kalt extrahierten Cold Brew Getränken (Kaffee, Matcha, Kräutertee & Decaf) in 330 ml Mehrweg-Glasflaschen, personalisiert nach individuellen Bedürfnissen wie Energie, Fokus, Ruhe und Frauenzyklus-Balance.",
+        "knowsAbout": ["Bio Cold Brew Kaffee", "Zeremonie-Matcha", "Zyklus-Balance Kräutertee", "16-Stunden Kaltextraktion", "Mehrweg Glasflaschen"]
+      },
+      {
+        "@type": "Product",
+        "name": "BIOVIA BALANCE — Matcha Erdbeer-Hibiskus Cold Brew (330 ml)",
+        "brand": { "@type": "Brand", "name": "BIOVIA" },
+        "description": "Bio-Uji-Matcha trifft auf 16h kalt extrahierte Erdbeer-Hibiskus-Infusion und Mönchspfeffer für sanfte Energie und Unterstützung im Frauenzyklus.",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "EUR",
+          "price": "3.99",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "BIOVIA ENERGY — Single-Origin Bio Cold Brew Coffee (330 ml)",
+        "brand": { "@type": "Brand", "name": "BIOVIA" },
+        "description": "100 % Arabica Single-Origin Bio-Kaffee, 16 Stunden kalt gebrüht für bis zu 65 % weniger Säure und maximale Wachheit.",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "EUR",
+          "price": "3.49",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Was ist der Unterschied zwischen BIOVIA Cold Brew und normalem Eiskaffee?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BIOVIA Cold Brews werden 16 Stunden lang in kaltem Wasser statt mit Hitze extrahiert. Dadurch lösen sich bis zu 65 % weniger Bitterstoffe und Säuren, während natürliche Aromen und Koffein schonend erhalten bleiben – ganz ohne Industriezucker."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Welche Zutaten nutzt BIOVIA BALANCE zur Unterstützung im Frauenzyklus?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BIOVIA BALANCE kombiniert japanischen Bio-Uji-Matcha (sanftes Koffein durch L-Theanin) mit kalt extrahierten Hibiskusblüten, Bio-Erdbeeren und traditionellem Mönchspfeffer."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    body {
+      background-color: #F7F5F0;
+      color: #1A1412;
+      overflow-x: hidden;
+    }
+
+    /* Fotorealistischer Wolkenhimmel (Primärbild mit hochauflösendem Echtfoto-Fallback) */
+    .real-sky-backdrop {
+      background-color: #A8D5F2;
+      background-image:
+        linear-gradient(180deg, rgba(168, 213, 242, 0.22) 0%, rgba(168, 213, 242, 0.05) 55%, rgba(247, 245, 240, 0.96) 100%),
+        url('watermarked_img_10388402879509979681.jpg'),
+        url('https://images.unsplash.com/photo-1513002749550-c59d786b8e6c?auto=format&fit=crop&w=2200&q=85');
+      background-size: cover;
+      background-position: center 30%;
+      background-repeat: no-repeat;
+    }
+
+    /* Sekundäre Wolken-Parallax-Ebene für echte räumliche Tiefe */
+    .real-cloud-drift {
+      background-image:
+        url('watermarked_img_10388402879509979681.jpg'),
+        url('https://images.unsplash.com/photo-1534088568595-a066f410bcda?auto=format&fit=crop&w=2200&q=80');
+      background-size: 118% auto;
+      background-position: center 45%;
+      mix-blend-mode: screen;
+      opacity: 0.32;
+    }
+
+    /* Fotorealistisches Wäscheleinen-Editorial-Banner */
+    .real-clothesline-banner {
+      background-color: #A8D5F2;
+      background-image:
+        linear-gradient(90deg, rgba(26, 20, 18, 0.62) 0%, rgba(26, 20, 18, 0.28) 55%, rgba(26, 20, 18, 0.08) 100%),
+        url('watermarked_img_8137479381299620725.jpg'),
+        url('https://images.unsplash.com/photo-1513002749550-c59d786b8e6c?auto=format&fit=crop&w=2000&q=85');
+      background-size: cover;
+      background-position: center 40%;
+    }
+
+    /* Subtile Travertin-Steinstruktur für den Editorial-Bereich */
+    .travertine-surface {
+      background-color: #F7F5F0;
+      background-image:
+        radial-gradient(rgba(26, 20, 18, 0.03) 1px, transparent 0),
+        linear-gradient(180deg, #F7F5F0 0%, #EFECE4 100%);
+      background-size: 22px 22px, 100% 100%;
+    }
+
+    /* Fotorealistischer Glanz & Studio-Vignette für Produktbilder */
+    .photo-card-frame {
+      box-shadow: 0 24px 48px -12px rgba(26, 20, 18, 0.28), 0 8px 20px -6px rgba(26, 20, 18, 0.14);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F7F5F0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C9C3B8;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #1A1412;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-crimson selection:text-white travertine-surface">
+
+  <!-- ==================== 1. STICKY MINIMALIST HEADER ==================== -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
+      <!-- Markenlogo: Archivo Black + Pacifico Schreibschrift -->
+      <a href="#" class="group relative inline-flex flex-col items-start leading-none select-none">
+        <span class="font-display text-2xl sm:text-3xl tracking-tight text-espresso uppercase drop-shadow-[0_1px_0_rgba(255,255,255,0.6)]">BIOVIA</span>
+        <span class="font-script text-lg sm:text-xl text-crimson -mt-2 ml-4 -rotate-3 transition-transform duration-300 group-hover:rotate-0">
+          Cold Brews
+        </span>
+      </a>
+
+      <!-- Minimalistische Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-espresso/85">
+        <a href="#scrolly-stage" class="hover:text-crimson transition-colors">16h Prozess</a>
+        <a href="#mood-finder" class="hover:text-crimson transition-colors">Mood-Finder</a>
+        <a href="#shop-grid" class="hover:text-crimson transition-colors">330 ml Sorten</a>
+        <a href="#faq-section" class="hover:text-crimson transition-colors">Wissen & FAQ</a>
+      </nav>
+
+      <!-- Warenkorb Trigger -->
+      <div class="flex items-center gap-3">
+        <a href="#mood-finder" class="hidden sm:inline-flex items-center px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-cream/85 backdrop-blur-sm border border-espresso/15 hover:border-espresso transition-colors">
+          Mix Your Mood
+        </a>
+        <button
+          id="open-cart-btn"
+          type="button"
+          class="inline-flex items-center gap-2 bg-espresso text-cream hover:bg-crimson transition-colors duration-200 px-4 sm:px-5 py-2.5 rounded-full text-sm font-semibold shadow-md cursor-pointer"
+          aria-label="Warenkorb öffnen"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span>Warenkorb (<span id="cart-count">0</span>)</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. SCROLL-DRIVEN STICKY HERO STAGE MIT ECHTEM WOLKENHIMMEL (300vh) ==================== -->
+  <section id="scrolly-stage" class="relative h-[300vh] w-full">
+    <!-- Sticky Viewport Container -->
+    <div id="sticky-viewport" class="sticky top-0 h-screen w-full overflow-hidden flex flex-col justify-between real-sky-backdrop">
+      
+      <!-- Echte Wolken-Parallax-Ebene 1 (bewegt sich beim Scrollen sanft mit) -->
+      <div id="real-sky-layer-1" class="absolute -inset-12 pointer-events-none real-sky-backdrop will-change-transform"></div>
+      <!-- Echte Wolken-Parallax-Ebene 2 (lichtdurchflutete Kumulus-Tiefe) -->
+      <div id="real-sky-layer-2" class="absolute -inset-16 pointer-events-none real-cloud-drift will-change-transform"></div>
+
+      <!-- Intro Headline im oberen Bereich (blendet beim Runterscrollen sanft aus) -->
+      <div id="hero-intro-text" class="relative z-20 pt-24 sm:pt-28 px-4 text-center max-w-3xl mx-auto transition-opacity duration-200">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cream/90 backdrop-blur-md border border-espresso/10 text-xs font-bold tracking-wide uppercase text-espresso mb-4 shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-crimson"></span>
+          100 % Bio • 330 ml Mehrweg-Glas • 16h Kalt gebrüht
+        </div>
+        <h1 class="font-display text-4xl sm:text-6xl md:text-7xl tracking-tight text-espresso leading-[0.95] uppercase drop-shadow-[0_2px_12px_rgba(255,255,255,0.65)]">
+          Bio, aber <br class="hidden sm:block" />
+          <span class="relative inline-block">
+            nicht beige.
+            <span class="font-script text-3xl sm:text-5xl text-crimson block sm:inline-block sm:ml-2 -rotate-3 drop-shadow-[0_2px_6px_rgba(255,255,255,0.8)]">
+              Your Vibe!
+            </span>
+          </span>
+        </h1>
+        <p class="mt-4 text-sm sm:text-base text-espresso/90 max-w-xl mx-auto font-semibold drop-shadow-[0_1px_6px_rgba(255,255,255,0.8)]">
+          Scrolle durch die Wolken, um unsere 16-Stunden-Kaltextraktion zu entdecken – oder wähle direkt deine 330-ml-Sorte.
+        </p>
+      </div>
+
+      <!-- Zentrale Fotorealistische Produkt-Bühne -->
+      <div class="relative z-10 flex-1 flex items-center justify-center my-auto px-4">
+        
+        <!-- Editorial Callout 01 (Links beim Scrollen) -->
+        <div id="callout-1" class="opacity-0 translate-y-6 pointer-events-none absolute left-4 sm:left-10 lg:left-20 top-1/2 -translate-y-1/2 max-w-[240px] sm:max-w-xs bg-cream/92 backdrop-blur-md p-5 rounded-3xl border border-espresso/10 shadow-xl z-30">
+          <span class="font-display text-xs tracking-widest text-crimson uppercase">01 — 16h Kaltextraktion</span>
+          <h2 class="font-display text-lg sm:text-xl text-espresso mt-1 leading-tight">Bis zu 65 % weniger Säure.</h2>
+          <p class="text-xs sm:text-sm text-espresso/80 mt-2 leading-relaxed">
+            Statt heißem Wasser nutzen wir 16 Stunden Zeit. Das Ergebnis: extrem sanfter Geschmack ohne Bitterstoffe und ohne Magenbrennen.
+          </p>
+        </div>
+
+        <!-- Editorial Callout 02 (Rechts beim Scrollen) -->
+        <div id="callout-2" class="opacity-0 translate-y-6 pointer-events-none absolute right-4 sm:right-10 lg:right-20 top-1/2 -translate-y-1/2 max-w-[240px] sm:max-w-xs bg-cream/92 backdrop-blur-md p-5 rounded-3xl border border-espresso/10 shadow-xl z-30">
+          <span class="font-display text-xs tracking-widest text-crimson uppercase">02 — Reine Bio-Botanicals</span>
+          <h2 class="font-display text-lg sm:text-xl text-espresso mt-1 leading-tight">100 % Bio & null Industriezucker.</h2>
+          <p class="text-xs sm:text-sm text-espresso/80 mt-2 leading-relaxed">
+            Single-Origin Arabica, japanischer Uji-Matcha, echte Erdbeeren, Hibiskus und Mönchspfeffer in wiederverwendbarem Milchglas.
+          </p>
+        </div>
+
+        <!-- Editorial Callout 03 (Links Unten beim Scrollen) -->
+        <div id="callout-3" class="opacity-0 translate-y-6 pointer-events-none absolute left-4 sm:left-10 lg:left-20 bottom-24 max-w-[250px] sm:max-w-xs bg-espresso text-cream p-5 rounded-3xl shadow-2xl z-30">
+          <span class="font-script text-xl text-skytop block mb-0.5">Tailored to you</span>
+          <h2 class="font-display text-lg sm:text-xl leading-tight">03 — Gemixt für deinen Mood.</h2>
+          <p class="text-xs sm:text-sm text-cream/85 mt-2 leading-relaxed">
+            Egal ob morgendlicher Fokus, tiefer Abend-Chill oder Zyklus-Balance: Unser Mood-Finder trifft deinen Geschmack.
+          </p>
+        </div>
+
+        <!-- Zentrale Fotorealistische Glasflaschen-Präsentation (echtes Foto mit weichem Studio-Rahmen) -->
+        <div id="hero-bottle-wrapper" class="relative z-20 w-56 sm:w-64 md:w-72 transition-transform duration-75 will-change-transform select-none">
+          <div class="relative rounded-[2.25rem] overflow-hidden photo-card-frame border-4 border-cream/90 bg-cream aspect-[3/4]">
+            <img
+              id="hero-product-photo"
+              src="watermarked_img_10418836395355603299.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=85';"
+              alt="BIOVIA BALANCE 330 ml Cold Brew Glasflasche mit Eiswürfeln und Erdbeer-Matcha"
+              class="w-full h-full object-cover object-center transition-all duration-500"
+            />
+            <!-- Dezenter Lichtverlauf & Live-Badge direkt auf der Produktkarte -->
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso/75 via-transparent to-transparent pointer-events-none"></div>
+            <div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between">
+              <span id="hero-photo-badge" class="px-3 py-1 rounded-full bg-cream/90 backdrop-blur-sm text-espresso font-display text-[11px] uppercase tracking-wider shadow-xs">
+                BIOVIA BALANCE
+              </span>
+              <span class="px-2.5 py-1 rounded-full bg-espresso/80 backdrop-blur-sm text-cream font-bold text-[10px]">
+                330 ml
+              </span>
+            </div>
+            <div class="absolute bottom-4 left-4 right-4 text-cream">
+              <p id="hero-photo-subtitle" class="font-script text-xl text-skytop leading-none">Matcha Strawberry</p>
+              <p id="hero-photo-meta" class="text-[11px] font-medium text-cream/90 mt-1">
+                65 mg Sanft-Koffein • 100 % Bio
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interaktiver Sorten-Umschalter unten in der Hero-Stage -->
+      <div class="relative z-30 pb-6 sm:pb-8 px-4 flex flex-col items-center">
+        <div class="inline-flex flex-wrap justify-center gap-1.5 sm:gap-2 p-1.5 rounded-full bg-cream/92 backdrop-blur-md border border-espresso/15 shadow-lg">
+          <button type="button" data-flavor="balance" class="flavor-pill active px-3.5 sm:px-4 py-1.5 rounded-full text-xs font-bold transition-all bg-espresso text-cream cursor-pointer">
+            Balance (Matcha-Berry)
+          </button>
+          <button type="button" data-flavor="energy" class="flavor-pill px-3.5 sm:px-4 py-1.5 rounded-full text-xs font-bold transition-all text-espresso hover:bg-espresso/10 cursor-pointer">
+            Energy (Coffee)
+          </button>
+          <button type="button" data-flavor="focus" class="flavor-pill px-3.5 sm:px-4 py-1.5 rounded-full text-xs font-bold transition-all text-espresso hover:bg-espresso/10 cursor-pointer">
+            Focus (Sencha-Citrus)
+          </button>
+          <button type="button" data-flavor="calm" class="flavor-pill px-3.5 sm:px-4 py-1.5 rounded-full text-xs font-bold transition-all text-espresso hover:bg-espresso/10 cursor-pointer">
+            Calm (Peach-Herbal)
+          </button>
+        </div>
+        <div class="mt-2.5 flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-espresso/80 bg-cream/65 backdrop-blur-xs px-3 py-0.5 rounded-full">
+          <span>Scrollen zum Entdecken</span>
+          <svg class="w-3.5 h-3.5 animate-bounce" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. INTERAKTIVER 3-SCHRITT MOOD-FINDER ==================== -->
+  <section id="mood-finder" class="py-20 sm:py-28 px-4 sm:px-8 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="font-script text-2xl sm:text-3xl text-crimson block">Tailored Cold Brews</span>
+      <h2 class="font-display text-3xl sm:text-5xl text-espresso uppercase tracking-tight mt-1">
+        Finde deinen Mood-Match
+      </h2>
+      <p class="text-espresso/75 mt-3 text-sm sm:text-base">
+        Wähle in drei kurzen Schritten dein aktuelles Bedürfnis, deine Lieblingsbasis und deinen Geschmack – wir empfehlen dir deine perfekte 330-ml-Rezeptur.
+      </p>
+    </div>
+
+    <div class="bg-cream rounded-[2rem] border border-espresso/10 shadow-[0_20px_50px_rgba(26,20,18,0.06)] p-6 sm:p-10 lg:p-12">
+      <!-- Schritt-Fortschritt -->
+      <div class="flex items-center justify-between max-w-md mx-auto mb-10">
+        <button type="button" data-step-nav="1" class="step-dot flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-espresso cursor-pointer">
+          <span class="w-7 h-7 rounded-full bg-espresso text-cream flex items-center justify-center">1</span>
+          <span class="hidden sm:inline">Bedürfnis</span>
+        </button>
+        <div class="h-px flex-1 bg-espresso/15 mx-3"></div>
+        <button type="button" data-step-nav="2" class="step-dot flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-espresso/50 cursor-pointer">
+          <span class="w-7 h-7 rounded-full bg-espresso/10 text-espresso flex items-center justify-center">2</span>
+          <span class="hidden sm:inline">Basis</span>
+        </button>
+        <div class="h-px flex-1 bg-espresso/15 mx-3"></div>
+        <button type="button" data-step-nav="3" class="step-dot flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-espresso/50 cursor-pointer">
+          <span class="w-7 h-7 rounded-full bg-espresso/10 text-espresso flex items-center justify-center">3</span>
+          <span class="hidden sm:inline">Geschmack</span>
+        </button>
+      </div>
+
+      <!-- STEP 1: BEDÜRFNIS -->
+      <div id="quiz-step-1" class="quiz-step">
+        <h3 class="font-display text-xl sm:text-2xl text-center text-espresso mb-6">
+          Was braucht dein Körper gerade am meisten?
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <button type="button" data-need="energy" class="need-option text-left p-5 rounded-2xl border-2 border-espresso/10 bg-offwhite hover:border-espresso transition-all cursor-pointer group">
+            <div class="w-10 h-10 rounded-xl bg-[#4A2E1B] text-cream flex items-center justify-center font-display text-sm mb-4">01</div>
+            <div class="font-display text-base text-espresso group-hover:text-crimson transition-colors">Energie & Wachheit</div>
+            <p class="text-xs text-espresso/70 mt-1.5 leading-relaxed">Klarer Koffein-Kick ohne Zittern oder Säure-Crash.</p>
+          </button>
+
+          <button type="button" data-need="balance" class="need-option text-left p-5 rounded-2xl border-2 border-espresso/10 bg-offwhite hover:border-espresso transition-all cursor-pointer group">
+            <div class="w-10 h-10 rounded-xl bg-[#E26D8A] text-cream flex items-center justify-center font-display text-sm mb-4">02</div>
+            <div class="font-display text-base text-espresso group-hover:text-crimson transition-colors">Frauenzyklus-Balance</div>
+            <p class="text-xs text-espresso/70 mt-1.5 leading-relaxed">Sanfte Pflanzenkraft mit Matcha, Hibiskus & Mönchspfeffer.</p>
+          </button>
+
+          <button type="button" data-need="focus" class="need-option text-left p-5 rounded-2xl border-2 border-espresso/10 bg-offwhite hover:border-espresso transition-all cursor-pointer group">
+            <div class="w-10 h-10 rounded-xl bg-[#5B8C3E] text-cream flex items-center justify-center font-display text-sm mb-4">03</div>
+            <div class="font-display text-base text-espresso group-hover:text-crimson transition-colors">Fokus & Konzentration</div>
+            <p class="text-xs text-espresso/70 mt-1.5 leading-relaxed">Langanhaltende mentale Klarheit für Uni & Deep Work.</p>
+          </button>
+
+          <button type="button" data-need="calm" class="need-option text-left p-5 rounded-2xl border-2 border-espresso/10 bg-offwhite hover:border-espresso transition-all cursor-pointer group">
+            <div class="w-10 h-10 rounded-xl bg-[#E89B6C] text-cream flex items-center justify-center font-display text-sm mb-4">04</div>
+            <div class="font-display text-base text-espresso group-hover:text-crimson transition-colors">Ruhe & Abend-Ritual</div>
+            <p class="text-xs text-espresso/70 mt-1.5 leading-relaxed">100 % koffeinfrei zum Abschalten und Runterkommen.</p>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 2: BASIS -->
+      <div id="quiz-step-2" class="quiz-step hidden">
+        <h3 class="font-display text-xl sm:text-2xl text-center text-espresso mb-6">
+          Welche 16h-Cold-Brew-Basis bevorzugst du?
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <button type="button" data-base="Bio Cold Brew Kaffee" class="base-option text-left p-5 rounded-2xl border-2 border-espresso/10 bg-offwhite hover:border-espresso transition-all cursor-pointer">
+            <div class="font-display text-base text-espresso">Bio Cold Brew Kaffee</div>
+            <p class="text-xs text-espresso/70 mt-1.5">Single-Origin Arabica, schokoladig-nussig, 110 mg Koffein.</p>
+          </button>
+          <button type="button" data-base="Zeremonie-Matcha" class="base-option text-left p-5 rounded-2xl border-2 border-espresso/10 bg-offwhite hover:border-espresso transition-all cursor-pointer">
+            <div class="font-display text-base text-espresso">Zeremonie-Matcha</div>
+            <p class="text-xs text-espresso/70 mt-1.5">Japanischer Uji-Matcha mit L-Theanin, 65 mg sanftes Koffein.</p>
+          </button>
+          <button type="button" data-base="Bio-Kräutertee" class="base-option text-left p-5 rounded-2xl border-2 border-espresso/10 bg-offwhite hover:border-espresso transition-all cursor-pointer">
+            <div class="font-display text-base text-espresso">Bio-Kräuter-Infusion</div>
+            <p class="text-xs text-espresso/70 mt-1.5">Kalt gezogene Blüten & Kräuter, 0 mg Koffein.</p>
+          </button>
+          <button type="button" data-base="Sencha Grüntee" class="base-option text-left p-5 rounded-2xl border-2 border-espresso/10 bg-offwhite hover:border-espresso transition-all cursor-pointer">
+            <div class="font-display text-base text-espresso">Sencha Grüntee</div>
+            <p class="text-xs text-espresso/70 mt-1.5">Frisch, belebend & leicht herb, 45 mg Koffein.</p>
+          </button>
+        </div>
+        <div class="mt-6 text-center">
+          <button type="button" onclick="goToQuizStep(1)" class="text-xs font-semibold underline text-espresso/60 hover:text-espresso cursor-pointer">
+            ← Zurück zu Schritt 1
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 3: GESCHMACKSPROFIL -->
+      <div id="quiz-step-3" class="quiz-step hidden">
+        <h3 class="font-display text-xl sm:text-2xl text-center text-espresso mb-6">
+          Welcher Geschmacks-Vibe passt heute zu dir?
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+          <button type="button" data-taste="Fruchtig-frisch" class="taste-option text-left p-5 rounded-2xl border-2 border-espresso/10 bg-offwhite hover:border-espresso transition-all cursor-pointer">
+            <div class="font-display text-base text-espresso">Fruchtig-frisch</div>
+            <p class="text-xs text-espresso/70 mt-1.5">Mit echter Bio-Erdbeere, Zitrus oder weißem Pfirsich.</p>
+          </button>
+          <button type="button" data-taste="Pur & klar" class="taste-option text-left p-5 rounded-2xl border-2 border-espresso/10 bg-offwhite hover:border-espresso transition-all cursor-pointer">
+            <div class="font-display text-base text-espresso">Pur & klar</div>
+            <p class="text-xs text-espresso/70 mt-1.5">Unverfälschter Cold-Brew-Charakter mit feiner Kakao- oder Grüntee-Note.</p>
+          </button>
+          <button type="button" data-taste="Sanft & blumig" class="taste-option text-left p-5 rounded-2xl border-2 border-espresso/10 bg-offwhite hover:border-espresso transition-all cursor-pointer">
+            <div class="font-display text-base text-espresso">Sanft & blumig</div>
+            <p class="text-xs text-espresso/70 mt-1.5">Zarte Noten von Hibiskus, Kamille und Zitronenverbene.</p>
+          </button>
+        </div>
+        <div class="mt-6 text-center">
+          <button type="button" onclick="goToQuizStep(2)" class="text-xs font-semibold underline text-espresso/60 hover:text-espresso cursor-pointer">
+            ← Zurück zu Schritt 2
+          </button>
+        </div>
+      </div>
+
+      <!-- ERGEBNIS-KARTE MIT ECHTEM PRODUKTFOTO -->
+      <div id="quiz-result" class="hidden">
+        <div class="bg-gradient-to-br from-[#A8D5F2]/35 via-offwhite to-[#F29CB0]/20 rounded-3xl p-6 sm:p-8 border border-espresso/10 flex flex-col md:flex-row items-center gap-8">
+          <!-- Fotorealistische Vorschau -->
+          <div class="w-full md:w-56 h-56 rounded-2xl overflow-hidden relative shrink-0 shadow-lg border-2 border-cream">
+            <img
+              id="result-photo"
+              src="watermarked_img_10418836395355603299.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=85';"
+              alt="Dein persönlicher BIOVIA Cold Brew Match"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3 text-center text-cream">
+              <span class="font-script text-lg text-skytop block leading-none">Dein Match</span>
+              <span id="result-code-badge" class="font-display text-xs tracking-widest uppercase mt-1 inline-block px-3 py-0.5 rounded-full bg-cream text-espresso">BALANCE</span>
+            </div>
+          </div>
+
+          <!-- Empfehlungstext & Direktkauf -->
+          <div class="flex-1 text-center md:text-left">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cream border border-espresso/10 text-xs font-bold text-crimson mb-2">
+              98 % Übereinstimmung mit deinem Profil
+            </div>
+            <h3 id="result-title" class="font-display text-2xl sm:text-3xl text-espresso">BIOVIA BALANCE — Matcha Strawberry Hibiscus</h3>
+            <p id="result-desc" class="text-sm text-espresso/80 mt-2 leading-relaxed">
+              Perfekt abgestimmt auf dein Bedürfnis nach sanfter Energie und Balance: 16h kalt extrahierter Uji-Matcha trifft auf fruchtige Bio-Erdbeere und Hibiskus.
+            </p>
+            <div id="result-meta" class="mt-4 flex flex-wrap justify-center md:justify-start gap-2 text-xs font-semibold text-espresso/75">
+              <!-- Badges per JS -->
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-4">
+              <span id="result-price" class="font-display text-2xl text-espresso">3,99 €</span>
+              <button
+                id="result-add-btn"
+                type="button"
+                class="bg-crimson hover:bg-crimsonDark text-white font-bold text-sm px-6 py-3 rounded-full shadow-sm transition-colors cursor-pointer"
+              >
+                In den Warenkorb
+              </button>
+              <button
+                type="button"
+                onclick="resetQuiz()"
+                class="text-xs font-semibold text-espresso/70 hover:text-espresso underline cursor-pointer"
+              >
+                Neu konfigurieren
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. CLEAN PRODUCT GRID MIT ECHTEN PRODUKTFOTOS ==================== -->
+  <section id="shop-grid" class="py-16 sm:py-24 px-4 sm:px-8 max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+      <div>
+        <span class="font-script text-2xl sm:text-3xl text-crimson block">Ready to Drink</span>
+        <h2 class="font-display text-3xl sm:text-5xl text-espresso uppercase tracking-tight">
+          Unsere 330 ml Cold Brews
+        </h2>
+      </div>
+      <p class="text-sm text-espresso/75 max-w-md">
+        Jede Flasche wird in Deutschland 16 Stunden kalt gebrüht, bio-zertifiziert abgefüllt und im nachhaltigen Mehrweg-Milchglas geliefert.
+      </p>
+    </div>
+
+    <!-- 4 Produktkarten -->
+    <div id="products-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Karten werden via JS mit echten Fotos gerendert -->
+    </div>
+  </section>
+
+  <!-- ==================== 5. EDITORIAL BRAND STORY BANNER MIT ECHTEM WÄSCHELEINEN-FOTO ==================== -->
+  <section class="py-16 px-4 sm:px-8 max-w-7xl mx-auto">
+    <div class="rounded-[2.25rem] real-clothesline-banner p-8 sm:p-14 lg:p-16 border border-espresso/15 relative overflow-hidden shadow-xl">
+      <div class="max-w-xl relative z-10 text-cream">
+        <span class="inline-block px-3 py-1 rounded-full bg-cream/90 text-espresso font-display text-[11px] uppercase tracking-widest mb-3">
+          Unsere Philosophie
+        </span>
+        <h2 class="font-display text-3xl sm:text-5xl text-cream uppercase leading-[0.98] drop-shadow-sm">
+          Nachhaltig wach. <br />
+          <span class="font-script text-3xl sm:text-5xl text-skytop normal-case">Individuell gemixt.</span>
+        </h2>
+        <p class="mt-4 text-sm sm:text-base text-cream/95 leading-relaxed font-medium drop-shadow-xs">
+          Der Name <strong>BIOVIA</strong> verbindet <em>Bio</em> (100 % kontrolliert biologische Rohstoffe & faire Lieferketten) mit <em>Via</em> (lateinisch für Weg). Wir glauben, dass funktionale Getränke weder nach künstlichem Energy-Drink noch nach langweiligem Reformhaus aussehen müssen.
+        </p>
+        <div class="mt-6 grid grid-cols-3 gap-4 pt-6 border-t border-cream/25">
+          <div>
+            <div class="font-display text-2xl sm:text-3xl text-cream">16 Std.</div>
+            <div class="text-xs text-cream/85 font-medium">Kaltextraktion</div>
+          </div>
+          <div>
+            <div class="font-display text-2xl sm:text-3xl text-cream">-65 %</div>
+            <div class="text-xs text-cream/85 font-medium">Weniger Säure</div>
+          </div>
+          <div>
+            <div class="font-display text-2xl sm:text-3xl text-cream">0 g</div>
+            <div class="text-xs text-cream/85 font-medium">Industriezucker</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. SEO & GEO FAQ ACCORDION ==================== -->
+  <section id="faq-section" class="py-16 sm:py-24 px-4 sm:px-8 max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="font-script text-2xl sm:text-3xl text-crimson block">Transparenz & Wissen</span>
+      <h2 class="font-display text-3xl sm:text-4xl text-espresso uppercase tracking-tight">
+        Häufige Fragen zu BIOVIA
+      </h2>
+    </div>
+
+    <div class="space-y-3" id="faq-accordion">
+      <!-- FAQ Item 1 -->
+      <div class="faq-item bg-cream rounded-2xl border border-espresso/10 overflow-hidden">
+        <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display text-base sm:text-lg text-espresso cursor-pointer">
+          <span>Was ist der Unterschied zwischen Cold Brew und klassischem Eiskaffee?</span>
+          <span class="faq-icon text-crimson text-2xl font-sans leading-none transition-transform duration-200">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-5 text-sm text-espresso/80 leading-relaxed">
+          Klassischer Eiskaffee wird heiß gebrüht und anschließend abgekühlt – dabei entstehen Bitterstoffe und Chlorogensäuren. <strong>BIOVIA Cold Brews</strong> ziehen 16 Stunden lang in kaltem Wasser. Dadurch bleiben sie von Natur aus mild, magenschonend und süßlich, ganz ohne zugesetzten Zucker.
+        </div>
+      </div>
+
+      <!-- FAQ Item 2 -->
+      <div class="faq-item bg-cream rounded-2xl border border-espresso/10 overflow-hidden">
+        <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display text-base sm:text-lg text-espresso cursor-pointer">
+          <span>Wie unterstützt BIOVIA BALANCE den Frauenzyklus?</span>
+          <span class="faq-icon text-crimson text-2xl font-sans leading-none transition-transform duration-200">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-5 text-sm text-espresso/80 leading-relaxed">
+          <strong>BIOVIA BALANCE</strong> kombiniert hochwertigen Bio-Uji-Matcha (dessen L-Theanin für ruhige, ausgeglichene Energie ohne Cortisol-Spitzen sorgt) mit kalt extrahiertem Hibiskus, Bio-Erdbeeren und Mönchspfeffer-Extrakt – ideal in der Lutealphase oder während der Menstruation.
+        </div>
+      </div>
+
+      <!-- FAQ Item 3 -->
+      <div class="faq-item bg-cream rounded-2xl border border-espresso/10 overflow-hidden">
+        <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display text-base sm:text-lg text-espresso cursor-pointer">
+          <span>Wie nachhaltig sind die 330 ml Flaschen und Zutaten?</span>
+          <span class="faq-icon text-crimson text-2xl font-sans leading-none transition-transform duration-200">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-5 text-sm text-espresso/80 leading-relaxed">
+          Alle Rohstoffe stammen aus 100 % kontrolliert biologischem Anbau. Wir füllen in wiederverwendbare 330-ml-Milchglasflaschen (Mehrweg-System) ab und nutzen wasserlösliche, kompostierbare Etiketten ohne Plastikfolie.
+        </div>
+      </div>
+
+      <!-- FAQ Item 4 -->
+      <div class="faq-item bg-cream rounded-2xl border border-espresso/10 overflow-hidden">
+        <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display text-base sm:text-lg text-espresso cursor-pointer">
+          <span>Wie viel Koffein steckt in den verschiedenen BIOVIA Sorten?</span>
+          <span class="faq-icon text-crimson text-2xl font-sans leading-none transition-transform duration-200">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-5 text-sm text-espresso/80 leading-relaxed">
+          <strong>BIOVIA ENERGY</strong> (Arabica Coffee) enthält ca. 110 mg natürliches Koffein pro 330 ml Flasche. <strong>BIOVIA BALANCE</strong> (Uji-Matcha) liefert ca. 65 mg sanftes Koffein, <strong>BIOVIA FOCUS</strong> (Sencha-Grüntee) ca. 45 mg und <strong>BIOVIA CALM</strong> ist zu 100 % koffeinfrei (0 mg).
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-espresso/10 bg-cream py-12 px-4 sm:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div>
+        <span class="font-display text-2xl text-espresso">BIOVIA</span>
+        <span class="font-script text-lg text-crimson ml-1.5">Cold Brews</span>
+        <p class="text-xs text-espresso/65 mt-1">
+          Studentisches Online-Marketing-Projekt • 100 % Bio & Personalisiert
+        </p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-6 text-xs font-semibold text-espresso/75">
+        <a href="#scrolly-stage" class="hover:text-crimson">16h Prozess</a>
+        <a href="#mood-finder" class="hover:text-crimson">Mood-Finder</a>
+        <a href="#shop-grid" class="hover:text-crimson">Shop</a>
+        <a href="#faq-section" class="hover:text-crimson">SEO & GEO FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 7. SLIDE-OVER SHOPPING CART DRAWER ==================== -->
+  <div id="cart-backdrop" class="fixed inset-0 bg-espresso/40 backdrop-blur-xs z-50 hidden transition-opacity duration-300"></div>
+  <aside
+    id="cart-drawer"
+    class="fixed top-0 right-0 h-full w-full max-w-md bg-offwhite z-50 shadow-2xl translate-x-full transition-transform duration-300 flex flex-col border-l border-espresso/10"
+    aria-label="Warenkorb"
+  >
+    <!-- Drawer Header -->
+    <div class="p-6 border-b border-espresso/10 flex items-center justify-between bg-cream">
+      <div>
+        <h2 class="font-display text-xl text-espresso uppercase">Dein Warenkorb</h2>
+        <p id="shipping-progress-text" class="text-xs text-espresso/75 mt-0.5">
+          Noch <strong>25,00 €</strong> bis zum kostenlosen Klimaversand
+        </p>
+      </div>
+      <button id="close-cart-btn" type="button" class="w-9 h-9 rounded-full bg-offwhite hover:bg-espresso hover:text-cream flex items-center justify-center transition-colors cursor-pointer" aria-label="Schließen">
+        ✕
+      </button>
+    </div>
+
+    <!-- Versandkosten-Fortschrittsbalken -->
+    <div class="w-full h-1.5 bg-espresso/10">
+      <div id="shipping-progress-bar" class="h-full bg-crimson transition-all duration-300" style="width: 0%"></div>
+    </div>
+
+    <!-- Warenkorb Items -->
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+      <!-- Wird dynamisch befüllt -->
+    </div>
+
+    <!-- Warenkorb Footer -->
+    <div class="p-6 border-t border-espresso/10 bg-cream space-y-4">
+      <div class="flex items-center justify-between text-sm">
+        <span class="text-espresso/75">Zwischensumme (inkl. MwSt.)</span>
+        <span id="cart-subtotal" class="font-display text-xl text-espresso">0,00 €</span>
+      </div>
+      <button
+        id="checkout-btn"
+        type="button"
+        class="w-full py-3.5 rounded-full bg-crimson hover:bg-crimsonDark text-white font-bold text-sm uppercase tracking-wider shadow-md transition-colors cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+        disabled
+      >
+        Jetzt bestellen
+      </button>
+      <div id="checkout-feedback" class="hidden p-3.5 rounded-2xl bg-[#5B8C3E]/15 border border-[#5B8C3E]/30 text-xs text-espresso font-medium text-center">
+        Vielen Dank! Deine fiktive BIOVIA-Bestellung wurde erfolgreich simuliert.
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Benachrichtigung beim Hinzufügen -->
+  <div id="toast-notification" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-espresso text-cream px-5 py-3 rounded-full text-xs font-bold shadow-xl opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2">
+    <span class="w-2 h-2 rounded-full bg-crimson"></span>
+    <span id="toast-text">Zur Box hinzugefügt</span>
+  </div>
+
+  <!-- ==================== JAVASCRIPT: SCROLLYTELLING, QUIZ & SHOP LOGIK ==================== -->
+  <script>
+    // 1. PRODUKTKATALOG MIT ECHTEN PRODUKTFOTOS & FALLBACKS (330 ml Flaschen)
+    const PRODUCTS = [
+      {
+        id: 'energy',
+        code: 'ENERGY',
+        name: 'BIOVIA ENERGY',
+        subtitle: 'Single-Origin Cold Brew Coffee',
+        notes: 'Kakao • Geröstete Haselnuss • Null Säure',
+        caffeine: '110 mg Koffein',
+        price: 3.49,
+        image: 'watermarked_img_2721587668657518732.jpg',
+        fallbackImage: 'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85',
+        objectPosition: '18% center',
+        badgeColor: 'bg-[#3E2214] text-cream'
+      },
+      {
+        id: 'balance',
+        code: 'BALANCE',
+        name: 'BIOVIA BALANCE',
+        subtitle: 'Matcha Strawberry Hibiscus',
+        notes: 'Uji-Matcha • Bio-Erdbeere • Mönchspfeffer',
+        caffeine: '65 mg Sanft-Koffein',
+        price: 3.99,
+        image: 'watermarked_img_10418836395355603299.jpg',
+        fallbackImage: 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=85',
+        objectPosition: 'center center',
+        badgeColor: 'bg-[#E26D8A] text-cream'
+      },
+      {
+        id: 'focus',
+        code: 'FOCUS',
+        name: 'BIOVIA FOCUS',
+        subtitle: 'Sencha Zitronenverbene & Ginseng',
+        notes: 'Grüntee • Frische Yuzu • Kräuter-Klarheit',
+        caffeine: '45 mg Koffein',
+        price: 3.49,
+        image: 'watermarked_img_8137479381299620725.jpg',
+        fallbackImage: 'https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=900&q=85',
+        objectPosition: 'center 72%',
+        badgeColor: 'bg-[#5B8C3E] text-cream'
+      },
+      {
+        id: 'calm',
+        code: 'CALM',
+        name: 'BIOVIA CALM',
+        subtitle: 'White Peach, Kamille & Lavendel',
+        notes: 'Weißer Pfirsich • Bio-Melisse • Koffeinfrei',
+        caffeine: '0 mg Koffeinfrei',
+        price: 3.49,
+        image: 'watermarked_img_2721587668657518732.jpg',
+        fallbackImage: 'https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85',
+        objectPosition: '84% center',
+        badgeColor: 'bg-[#E08A54] text-cream'
+      }
+    ];
+
+    // 2. HEADER GLASSMORPHISM BEIM SCROLLEN
+    const header = document.getElementById('main-header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 30) {
+        header.classList.add('bg-cream/85', 'backdrop-blur-md', 'border-b', 'border-espresso/10', 'shadow-xs');
+      } else {
+        header.classList.remove('bg-cream/85', 'backdrop-blur-md', 'border-b', 'border-espresso/10', 'shadow-xs');
+      }
+    }, { passive: true });
+
+    // 3. SCROLLYTELLING PHYSIK MIT ECHTEN WOLKEN-PARALLAX-EBENEN (requestAnimationFrame)
+    const scrollyStage = document.getElementById('scrolly-stage');
+    const bottleWrapper = document.getElementById('hero-bottle-wrapper');
+    const heroIntroText = document.getElementById('hero-intro-text');
+    const callout1 = document.getElementById('callout-1');
+    const callout2 = document.getElementById('callout-2');
+    const callout3 = document.getElementById('callout-3');
+
+    const skyLayer1 = document.getElementById('real-sky-layer-1');
+    const skyLayer2 = document.getElementById('real-sky-layer-2');
+
+    let ticking = false;
+
+    function updateScrollytelling() {
+      const rect = scrollyStage.getBoundingClientRect();
+      const scrollableDistance = rect.height - window.innerHeight;
+      let progress = 0;
+      if (scrollableDistance > 0) {
+        progress = Math.min(Math.max(-rect.top / scrollableDistance, 0), 1);
+      }
+
+      // Fotorealistische Produktkarte: sanfte Neigung & Zoom beim Scrollen
+      const rotateDeg = Math.sin(progress * Math.PI * 1.3) * 6;
+      const scaleVal = 1 + Math.sin(progress * Math.PI) * 0.12;
+      const translateYVal = progress * -14;
+      bottleWrapper.style.transform = `translate3d(0, ${translateYVal}px, 0) rotate(${rotateDeg}deg) scale(${scaleVal})`;
+
+      // Intro Headline sanft ausblenden zwischen 0% und 22% Scroll
+      const introOpacity = Math.max(1 - progress * 4.5, 0);
+      heroIntroText.style.opacity = introOpacity;
+      heroIntroText.style.transform = `translateY(${-progress * 55}px)`;
+
+      // Echter Wolkenhimmel Parallax (verschiedene Geschwindigkeiten für räumliche Tiefe)
+      skyLayer1.style.transform = `translate3d(${progress * -28}px, ${progress * -45}px, 0) scale(${1 + progress * 0.08})`;
+      skyLayer2.style.transform = `translate3d(${progress * 55}px, ${progress * -75}px, 0) scale(${1.05 + progress * 0.12})`;
+
+      // Sequenzielle Editorial Callouts ein-/ausblenden
+      setCalloutVisibility(callout1, progress, 0.14, 0.42);
+      setCalloutVisibility(callout2, progress, 0.44, 0.72);
+      setCalloutVisibility(callout3, progress, 0.74, 0.98);
+
+      ticking = false;
+    }
+
+    function setCalloutVisibility(el, progress, start, end) {
+      if (progress >= start && progress <= end) {
+        const mid = (start + end) / 2;
+        const halfSpan = (end - start) / 2;
+        const localAlpha = 1 - Math.pow(Math.abs(progress - mid) / halfSpan, 2.2);
+        el.style.opacity = Math.max(0, Math.min(1, localAlpha));
+        el.style.transform = `translateY(calc(-50% + ${(1 - localAlpha) * 16}px))`;
+      } else {
+        el.style.opacity = 0;
+      }
+    }
+
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateScrollytelling);
+        ticking = true;
+      }
+    }, { passive: true });
+    updateScrollytelling();
+
+    // 4. HERO PRODUKTFOTO-UMSCHALTER (4 Sorten Live-Vorschau)
+    const flavorPills = document.querySelectorAll('.flavor-pill');
+    const heroProductPhoto = document.getElementById('hero-product-photo');
+    const heroPhotoBadge = document.getElementById('hero-photo-badge');
+    const heroPhotoSubtitle = document.getElementById('hero-photo-subtitle');
+    const heroPhotoMeta = document.getElementById('hero-photo-meta');
+
+    flavorPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        const flavorId = pill.getAttribute('data-flavor');
+        const product = PRODUCTS.find(p => p.id === flavorId);
+        if (!product) return;
+
+        flavorPills.forEach(btn => {
+          btn.classList.remove('bg-espresso', 'text-cream');
+          btn.classList.add('text-espresso', 'hover:bg-espresso/10');
+        });
+        pill.classList.add('bg-espresso', 'text-cream');
+        pill.classList.remove('text-espresso', 'hover:bg-espresso/10');
+
+        heroProductPhoto.onerror = function() {
+          this.onerror = null;
+          this.src = product.fallbackImage;
+        };
+        heroProductPhoto.src = product.image;
+        heroProductPhoto.style.objectPosition = product.objectPosition;
+        heroPhotoBadge.textContent = product.name;
+        heroPhotoSubtitle.textContent = product.subtitle;
+        heroPhotoMeta.textContent = `${product.caffeine} • 100 % Bio`;
+      });
+    });
+
+    // 5. PRODUKT-GRID MIT ECHTEN PRODUKTFOTOS RENDERN
+    const productsContainer = document.getElementById('products-container');
+    PRODUCTS.forEach(prod => {
+      const card = document.createElement('article');
+      card.className = 'group bg-cream rounded-3xl border border-espresso/10 overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(26,20,18,0.1)]';
+      card.innerHTML = `
+        <div>
+          <!-- Fotorealistische Flaschen-Ansicht -->
+          <div class="h-64 bg-offwhite relative overflow-hidden">
+            <img
+              src="${prod.image}"
+              onerror="this.onerror=null;this.src='${prod.fallbackImage}';"
+              alt="${prod.name} — ${prod.subtitle}"
+              style="object-position: ${prod.objectPosition};"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso/45 via-transparent to-transparent pointer-events-none"></div>
+            <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-full text-[11px] font-bold shadow-xs ${prod.badgeColor}">
+              ${prod.caffeine}
+            </span>
+            <span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-cream/90 text-espresso">
+              330 ml
+            </span>
+          </div>
+
+          <!-- Produktinfos -->
+          <div class="p-6">
+            <h3 class="font-display text-xl text-espresso">${prod.name}</h3>
+            <p class="text-xs font-semibold text-crimson mt-0.5">${prod.subtitle}</p>
+            <p class="text-xs text-espresso/75 mt-3 leading-relaxed">${prod.notes}</p>
+          </div>
+        </div>
+
+        <!-- Preis & Warenkorb-Button -->
+        <div class="px-6 pb-6 pt-2 flex items-center justify-between border-t border-espresso/5">
+          <div>
+            <span class="font-display text-xl text-espresso">${formatPrice(prod.price)}</span>
+            <span class="block text-[10px] text-espresso/55">inkl. MwSt. • zzgl. Pfand</span>
+          </div>
+          <button
+            type="button"
+            onclick="addToCart('${prod.id}')"
+            class="px-4 py-2.5 rounded-full bg-espresso hover:bg-crimson text-cream text-xs font-bold transition-colors cursor-pointer"
+          >
+            + In den Warenkorb
+          </button>
+        </div>
+      `;
+      productsContainer.appendChild(card);
+    });
+
+    // 6. INTERAKTIVER 3-SCHRITT MOOD-FINDER KONFIGURATOR
+    const quizState = {
+      need: 'balance',
+      base: 'Zeremonie-Matcha',
+      taste: 'Fruchtig-frisch'
+    };
+
+    function goToQuizStep(stepNum) {
+      document.querySelectorAll('.quiz-step').forEach(el => el.classList.add('hidden'));
+      document.getElementById('quiz-result').classList.add('hidden');
+      const target = document.getElementById(`quiz-step-${stepNum}`);
+      if (target) target.classList.remove('hidden');
+
+      document.querySelectorAll('.step-dot').forEach(dot => {
+        const s = parseInt(dot.getAttribute('data-step-nav'), 10);
+        const circle = dot.querySelector('span:first-child');
+        if (s <= stepNum) {
+          dot.classList.remove('text-espresso/50');
+          dot.classList.add('text-espresso');
+          circle.classList.remove('bg-espresso/10', 'text-espresso');
+          circle.classList.add('bg-espresso', 'text-cream');
+        } else {
+          dot.classList.add('text-espresso/50');
+          dot.classList.remove('text-espresso');
+          circle.classList.add('bg-espresso/10', 'text-espresso');
+          circle.classList.remove('bg-espresso', 'text-cream');
+        }
+      });
+    }
+
+    document.querySelectorAll('.need-option').forEach(btn => {
+      btn.addEventListener('click', () => {
+        quizState.need = btn.getAttribute('data-need');
+        goToQuizStep(2);
+      });
+    });
+
+    document.querySelectorAll('.base-option').forEach(btn => {
+      btn.addEventListener('click', () => {
+        quizState.base = btn.getAttribute('data-base');
+        goToQuizStep(3);
+      });
+    });
+
+    document.querySelectorAll('.taste-option').forEach(btn => {
+      btn.addEventListener('click', () => {
+        quizState.taste = btn.getAttribute('data-taste');
+        showQuizResult();
+      });
+    });
+
+    function showQuizResult() {
+      document.querySelectorAll('.quiz-step').forEach(el => el.classList.add('hidden'));
+      const resultBox = document.getElementById('quiz-result');
+      resultBox.classList.remove('hidden');
+
+      const matchedProduct = PRODUCTS.find(p => p.id === quizState.need) || PRODUCTS[1];
+
+      const resultPhoto = document.getElementById('result-photo');
+      resultPhoto.onerror = function() {
+        this.onerror = null;
+        this.src = matchedProduct.fallbackImage;
+      };
+      resultPhoto.src = matchedProduct.image;
+      resultPhoto.style.objectPosition = matchedProduct.objectPosition;
+
+      document.getElementById('result-code-badge').textContent = matchedProduct.code;
+      document.getElementById('result-title').textContent = `${matchedProduct.name} — ${matchedProduct.subtitle}`;
+      document.getElementById('result-desc').textContent = `Deine Auswahl (${quizState.base}, ${quizState.taste}) passt ideal zu ${matchedProduct.name}: 16 Stunden kalt extrahiert mit ${matchedProduct.notes}.`;
+      document.getElementById('result-price').textContent = formatPrice(matchedProduct.price);
+
+      const metaContainer = document.getElementById('result-meta');
+      metaContainer.innerHTML = `
+        <span class="px-3 py-1 rounded-full bg-cream border border-espresso/10">${matchedProduct.caffeine}</span>
+        <span class="px-3 py-1 rounded-full bg-cream border border-espresso/10">${quizState.taste}</span>
+        <span class="px-3 py-1 rounded-full bg-cream border border-espresso/10">330 ml Bio-Glasflasche</span>
+      `;
+
+      const addBtn = document.getElementById('result-add-btn');
+      addBtn.onclick = () => addToCart(matchedProduct.id);
+    }
+
+    function resetQuiz() {
+      goToQuizStep(1);
+    }
+
+    // 7. FAQ ACCORDION
+    document.querySelectorAll('.faq-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.parentElement;
+        const content = item.querySelector('.faq-content');
+        const icon = item.querySelector('.faq-icon');
+        const isOpen = !content.classList.contains('hidden');
+
+        document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.faq-icon').forEach(i => i.textContent = '+');
+
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          icon.textContent = '−';
+        }
+      });
+    });
+
+    // 8. WARENKORB-FUNKTIONALITÄT & SLIDE-OVER DRAWER
+    let cart = [];
+    const FREE_SHIPPING_THRESHOLD = 25.00;
+
+    const cartDrawer = document.getElementById('cart-drawer');
+    const cartBackdrop = document.getElementById('cart-backdrop');
+    const openCartBtn = document.getElementById('open-cart-btn');
+    const closeCartBtn = document.getElementById('close-cart-btn');
+    const cartCountEl = document.getElementById('cart-count');
+    const cartItemsContainer = document.getElementById('cart-items-container');
+    const cartSubtotalEl = document.getElementById('cart-subtotal');
+    const shippingProgressText = document.getElementById('shipping-progress-text');
+    const shippingProgressBar = document.getElementById('shipping-progress-bar');
+    const checkoutBtn = document.getElementById('checkout-btn');
+    const checkoutFeedback = document.getElementById('checkout-feedback');
+
+    function openCart() {
+      cartBackdrop.classList.remove('hidden');
+      cartDrawer.classList.remove('translate-x-full');
+      checkoutFeedback.classList.add('hidden');
+    }
+
+    function closeCart() {
+      cartBackdrop.classList.add('hidden');
+      cartDrawer.classList.add('translate-x-full');
+    }
+
+    openCartBtn.addEventListener('click', openCart);
+    closeCartBtn.addEventListener('click', closeCart);
+    cartBackdrop.addEventListener('click', closeCart);
+
+    function addToCart(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      const existing = cart.find(item => item.id === productId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...product, qty: 1 });
+      }
+
+      renderCart();
+      showToast(`${product.name} (330 ml) hinzugefügt`);
+    }
+
+    function updateQty(productId, delta) {
+      const idx = cart.findIndex(item => item.id === productId);
+      if (idx === -1) return;
+
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        cart.splice(idx, 1);
+      }
+      renderCart();
+    }
+
+    function renderCart() {
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      cartCountEl.textContent = totalItems;
+      cartSubtotalEl.textContent = formatPrice(subtotal);
+
+      const remaining = Math.max(0, FREE_SHIPPING_THRESHOLD - subtotal);
+      const percent = Math.min(100, (subtotal / FREE_SHIPPING_THRESHOLD) * 100);
+      shippingProgressBar.style.width = `${percent}%`;
+
+      if (remaining === 0 && subtotal > 0) {
+        shippingProgressText.innerHTML = `<span class="text-[#4D8B31] font-bold">Kostenloser Klimaversand freigeschaltet!</span>`;
+      } else {
+        shippingProgressText.innerHTML = `Noch <strong>${formatPrice(remaining)}</strong> bis zum kostenlosen Klimaversand`;
+      }
+
+      checkoutBtn.disabled = cart.length === 0;
+
+      if (cart.length === 0) {
+        cartItemsContainer.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12">
+            <span class="font-script text-2xl text-crimson">Noch leer hier</span>
+            <p class="text-sm text-espresso/70 mt-1 max-w-xs">
+              Wähle deinen Favoriten im Mood-Finder oder direkt aus unseren 330 ml Cold Brews.
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      cartItemsContainer.innerHTML = cart.map(item => `
+        <div class="flex items-center justify-between gap-4 bg-cream p-4 rounded-2xl border border-espresso/10">
+          <div class="flex items-center gap-3.5">
+            <img
+              src="${item.image}"
+              onerror="this.onerror=null;this.src='${item.fallbackImage}';"
+              alt="${item.name}"
+              style="object-position: ${item.objectPosition};"
+              class="w-12 h-14 rounded-xl object-cover shrink-0 border border-espresso/10"
+            />
+            <div>
+              <div class="font-display text-sm text-espresso">${item.name}</div>
+              <div class="text-xs text-espresso/65">${formatPrice(item.price)} / 330 ml</div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="updateQty('${item.id}', -1)" class="w-7 h-7 rounded-full bg-offwhite hover:bg-espresso hover:text-cream text-xs font-bold transition-colors cursor-pointer">−</button>
+            <span class="w-5 text-center text-xs font-bold">${item.qty}</span>
+            <button type="button" onclick="updateQty('${item.id}', 1)" class="w-7 h-7 rounded-full bg-offwhite hover:bg-espresso hover:text-cream text-xs font-bold transition-colors cursor-pointer">+</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    checkoutBtn.addEventListener('click', () => {
+      checkoutFeedback.classList.remove('hidden');
+      cart = [];
+      setTimeout(() => {
+        renderCart();
+      }, 1800);
+    });
+
+    function formatPrice(num) {
+      return num.toFixed(2).replace('.', ',') + ' €';
+    }
+
+    let toastTimeout;
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-text').textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-2');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+      }, 2400);
+    }
+
+    // Initiales Rendering
+    renderCart();
+  </script>
+</body>
+</html>
